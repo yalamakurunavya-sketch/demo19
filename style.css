@@ -1,0 +1,37 @@
+body{
+    margin: 50px;
+    background-color: aliceblue;
+}
+.display{
+    text-align: center;
+}
+h1{
+    margin-bottom: 10px;
+}
+span{
+    font-size: 25px;
+    padding: 20px;
+    color: gray;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 20px;
+}
+.card{
+    background-color: white;
+    padding: 10px;
+}
+p{
+    color: grey;
+}
+a{
+    text-decoration: none;
+    color: green;
+    
+}
